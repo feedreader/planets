@@ -15,6 +15,7 @@ Computers & Programming
 - [Planet KDE](https://planet.kde.org) - [(Config)](https://invent.kde.org/websites/planet-kde-org), [(planet.rb Script)](https://invent.kde.org/websites/planet-kde-org/-/blob/master/bin/jekyll-planet.rb)
 - [Planet Gentoo](https://planet.gentoo.org) 
 - [Planet for the MySQL Community](https://planet.oursqlcommunity.org/) - [(Config)](https://github.com/oursqlcommunity-org/planet)
+- [Planet Valkey](https://planet.valkey.io/) - [(Config)](https://github.com/valkey-io/planet/)
 
 Add Your Setup Here!
 
